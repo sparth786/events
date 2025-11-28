@@ -1,0 +1,119 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.description {
+  font-size: 0.9375rem;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.modulesList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.moduleItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--Materials-Ultrathin-2, rgba(37, 37, 37, 0.55)) !important;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.moduleItem:hover {
+  background: var(--color-card-hover);
+  border-color: var(--color-border-hover);
+}
+
+.moduleItem.enabled {
+  border-color: var(--color-primary);
+  background: rgba(138, 43, 226, 0.08);
+}
+
+.moduleIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: var(--Materials-Ultrathin-2, rgba(37, 37, 37, 0.55)) !important;
+  border-radius: 10px;
+  color: var(--color-text-secondary);
+  font-size: 1.5rem;
+}
+
+.moduleInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.moduleTitle {
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.moduleDescription {
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+}
+
+.toggle {
+  width: 44px;
+  height: 24px;
+  background: var(--color-border);
+  border-radius: 12px;
+  position: relative;
+  transition: background 0.2s ease;
+}
+
+.toggle.active {
+  background: var(--color-primary);
+}
+
+.toggleKnob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  background: white;
+  border-radius: 50%;
+  transition: transform 0.2s ease;
+}
+
+.toggle.active .toggleKnob {
+  transform: translateX(20px);
+}
+
+.addMore {
+  padding-top: 0.5rem;
+}
+
+.addButton {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: none;
+  border: none;
+  color: var(--color-text-muted);
+  font-family: inherit;
+  font-size: 0.875rem;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.actions {
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-border);
+}
+

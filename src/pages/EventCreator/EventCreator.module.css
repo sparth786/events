@@ -1,0 +1,247 @@
+.wrapper {
+  min-height: 100vh;
+  position: relative;
+  background: linear-gradient(180deg, 
+    rgba(241, 194, 219, 0.5) 0%, 
+    rgba(70, 73, 124, 0.5) 100%
+  );
+}
+
+.wrapper.hasBackground {
+  background: none;
+}
+
+.bgOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Save Draft Button */
+.saveDraftContainer {
+  position: fixed;
+  top: 1.5rem;
+  right: 1.5rem;
+  z-index: 10;
+}
+
+.saveDraftBtn {
+  background: var(--Materials-Ultrathin-2, rgba(37, 37, 37, 0.55)) !important;
+  border: 1px solid var(--color-border) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: all 0.2s ease;
+}
+
+.saveDraftBtn:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 768px) {
+  .saveDraftContainer {
+    top: 1rem;
+    right: 1rem;
+  }
+}
+
+/* Phone Section */
+.phoneSection {
+  margin-bottom: 0.5rem;
+}
+
+.phoneCard {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  border-radius: 16px !important;
+  padding: 16px !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  background: var(--Materials-Ultrathin-2, rgba(37, 37, 37, 0.55)) !important;
+  backdrop-filter: blur(80px);
+  -webkit-backdrop-filter: blur(80px);
+}
+
+.phoneContent {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  cursor: pointer;
+}
+
+.phoneIcon {
+  font-size: 1rem;
+}
+
+.phonePlaceholder {
+  flex: 1;
+  font-size: 0.9375rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.phoneValue {
+  flex: 1;
+  font-size: 0.9375rem;
+  color: #fff;
+  font-weight: 500;
+}
+
+.phoneArrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: var(--color-primary);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.phoneArrow:hover {
+  transform: translateX(2px);
+}
+
+/* Go Live Button */
+.goLiveBtn {
+  margin-top: 8px;
+  background-blend-mode: luminosity;
+  background: var(--Fills-Tertiary-1, rgba(194, 194, 194, 0.5)) !important;
+  border: none !important;
+  font-weight: 500;
+  height: 71px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.goLiveBtn span:last-child {
+  color: rgba(48, 209, 88, 1) !important;
+}
+
+/* Background Modal */
+.bgModalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  z-index: 1000;
+}
+
+.bgModal {
+  background: var(--Materials-Ultrathin-2, rgba(37, 37, 37, 0.55)) !important;
+  border-radius: 16px;
+  padding: 1.5rem;
+  width: 100%;
+  max-width: 500px;
+}
+
+.bgModal h3 {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+  color: var(--color-text-primary);
+}
+
+.bgModalActions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.bgRemoveBtn {
+  width: 100%;
+  color: #ff6b6b !important;
+  border-color: rgba(255, 107, 107, 0.3) !important;
+}
+
+.bgRemoveBtn:hover {
+  background: rgba(255, 107, 107, 0.1) !important;
+  border-color: rgba(255, 107, 107, 0.5) !important;
+}
+
+.bgModalClose {
+  width: 100%;
+}
+
+/* Error Banner */
+.errorBanner {
+  position: fixed;
+  top: 5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: rgba(255, 107, 107, 0.95);
+  color: white;
+  padding: 0.875rem 1.25rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(255, 107, 107, 0.3);
+  animation: slideIn 0.3s ease;
+  max-width: calc(100% - 2rem);
+}
+
+.errorBanner span {
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
+.errorDismiss {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+  margin-left: 0.5rem;
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+}
+
+.errorDismiss:hover {
+  opacity: 1;
+}
+
+/* Loading Banner */
+.loadingBanner {
+  position: fixed;
+  top: 5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--Materials-Ultrathin-2, rgba(37, 37, 37, 0.55)) !important;
+  color: var(--color-text-primary);
+  padding: 0.875rem 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  animation: slideIn 0.3s ease;
+}
+
+.loadingBanner span {
+  font-size: 0.9375rem;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
