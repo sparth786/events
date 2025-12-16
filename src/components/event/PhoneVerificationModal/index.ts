@@ -1,2 +1,0 @@
-export { PhoneVerificationModal } from './PhoneVerificationModal';
-

@@ -1,2 +1,0 @@
-export { QAModal } from './QAModal';
-
